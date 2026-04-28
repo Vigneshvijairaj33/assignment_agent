@@ -1,0 +1,51 @@
+Python Programming Fundamentals
+
+Introduction to Python
+Python is a high-level, interpreted programming language known for its simplicity and readability. It supports multiple programming paradigms including procedural, object-oriented, and functional programming.
+
+Data Structures in Python
+
+1. Lists
+Lists are ordered, mutable collections that can contain elements of different types. They are defined using square brackets.
+Example: my_list = [1, 2, 3, "hello", True]
+
+2. Tuples
+Tuples are ordered, immutable collections. Once created, their elements cannot be changed.
+Example: my_tuple = (1, 2, 3)
+
+3. Dictionaries
+Dictionaries store key-value pairs and provide fast lookup times. They are defined using curly braces.
+Example: my_dict = {"name": "John", "age": 30}
+
+4. Sets
+Sets are unordered collections of unique elements. They are useful for removing duplicates and performing set operations.
+Example: my_set = {1, 2, 3, 4}
+
+Control Flow
+
+Conditional Statements
+Python uses if, elif, and else for conditional execution.
+
+Loops
+- For loops: Iterate over sequences
+- While loops: Execute while condition is true
+
+Functions
+Functions are defined using the def keyword and can accept parameters and return values.
+
+Object-Oriented Programming
+Python supports classes and objects, inheritance, polymorphism, and encapsulation.
+
+Best Practices
+- Use meaningful variable names
+- Follow PEP 8 style guide
+- Write docstrings for functions
+- Handle exceptions properly
+- Use list comprehensions when appropriate
+
+Common Python Libraries
+- NumPy: Numerical computing
+- Pandas: Data analysis
+- Matplotlib: Data visualization
+- Requests: HTTP requests
+- Flask/Django: Web frameworks
